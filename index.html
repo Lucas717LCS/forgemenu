@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Lucas da Conceição">
+<meta name="theme-color" content="#0c0a09">
+<title>ForgeMenu — Cardápio digital com pedidos em tempo real</title>
+<meta name="description" content="Seu cardápio digital com QR Code, Pix e painel de pedidos em tempo real. Por CSForge.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="landing.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="ForgeMenu"><img src="logo-full.png" alt="ForgeMenu" height="40"></a>
+  <nav class="links">
+    <a href="#como">Como funciona</a><a href="#recursos">Recursos</a><a href="#planos">Planos</a><a href="#faq">Dúvidas</a>
+  </nav>
+  <a class="btn primary sm" href="demo.html">Ver demo ao vivo</a>
+</header>
+
+<section class="hero" id="top">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="hero-txt">
+    <span class="pill">🔥 Pedidos em tempo real · sem comissão</span>
+    <h1>Seu cardápio <span class="grad-text">vira vendas</span> no mesmo minuto.</h1>
+    <p>O cliente escaneia o QR Code, monta o pedido e paga no Pix. Na cozinha, o pedido pisca na tela com alerta sonoro. Sem app, sem taxa por pedido.</p>
+    <div class="cta">
+      <a class="btn primary" href="demo.html">▶ Testar agora</a>
+      <a class="btn ghost" id="ctaZap" href="#" target="_blank" rel="noopener">Quero para o meu negócio</a>
+    </div>
+    <ul class="mini"><li>✓ Pix com QR Code</li><li>✓ Mesa, retirada e entrega</li><li>✓ Funciona no celular</li></ul>
+  </div>
+  <div class="stage" id="stage">
+    <span class="fl f1">🍔</span><span class="fl f2">🍟</span><span class="fl f3">🥤</span><span class="fl f4">🍰</span><span class="fl f5">🔥</span>
+    <div class="phone" id="phone">
+      <div class="notch"></div>
+      <iframe src="cardapio.html?n=demo&embed=1&demo" title="Cardápio de demonstração" loading="lazy"></iframe>
+    </div>
+    <div class="ticket" id="ticket"><b>🔔 Novo pedido #128</b><span>2x Smash Duplo · Pix</span><em>R$ 64,80</em></div>
+  </div>
+</section>
+
+<section class="marq" aria-hidden="true"><div class="track" id="marq"></div></section>
+
+<section class="sec" id="como">
+  <h2>Do QR Code ao <span class="grad-text">pedido pronto</span> em 3 passos</h2>
+  <div class="steps">
+    <article><i>1</i><h3>Cliente escaneia</h3><p>QR Code na mesa, no balcão ou no Instagram. Abre direto no navegador.</p></article>
+    <article><i>2</i><h3>Monta e paga</h3><p>Escolhe itens e adicionais, informa como quer receber e paga com Pix.</p></article>
+    <article><i>3</i><h3>Cozinha recebe</h3><p>O pedido aparece no painel com som. É só avançar o status e o cliente acompanha.</p></article>
+  </div>
+</section>
+
+<section class="sec" id="recursos">
+  <h2>Tudo que um <span class="grad-text">delivery profissional</span> precisa</h2>
+  <div class="grid">
+    <article><span>⚡</span><h3>Tempo real</h3><p>Pedidos chegam na hora, sem atualizar a página.</p></article>
+    <article><span>🔔</span><h3>Alerta sonoro</h3><p>Som, notificação e título piscando para nenhum pedido passar batido.</p></article>
+    <article><span>💠</span><h3>Pix integrado</h3><p>QR Code e copia e cola gerados automaticamente com o valor certo.</p></article>
+    <article><span>🪑</span><h3>QR por mesa</h3><p>Gere e imprima um QR para cada mesa; o pedido já vem identificado.</p></article>
+    <article><span>📊</span><h3>Relatórios</h3><p>Faturamento, ticket médio, mais vendidos e horários de pico.</p></article>
+    <article><span>🎨</span><h3>Sua marca</h3><p>Logo, cores e fotos do seu jeito. Parece app próprio.</p></article>
+    <article><span>🖨️</span><h3>Comanda impressa</h3><p>Imprima o pedido para a cozinha com um clique.</p></article>
+    <article><span>💬</span><h3>WhatsApp</h3><p>Resumo do pedido pronto para enviar ao cliente ou ao estabelecimento.</p></article>
+    <article><span>🔒</span><h3>Seguro</h3><p>Preços calculados no servidor. Ninguém altera o valor do pedido.</p></article>
+  </div>
+</section>
+
+<section class="sec demo-cta">
+  <div class="box">
+    <h2>Veja <span class="grad-text">os dois lados</span> funcionando</h2>
+    <p>Faça um pedido no celular e acompanhe ele chegar no painel da cozinha, lado a lado.</p>
+    <a class="btn primary" href="demo.html">Abrir demonstração</a>
+  </div>
+</section>
+
+<section class="sec" id="planos">
+  <h2>Planos <span class="grad-text">simples</span>, sem comissão</h2>
+  <div class="plans" id="plans"></div>
+</section>
+
+<section class="sec narrow" id="faq">
+  <h2>Dúvidas <span class="grad-text">frequentes</span></h2>
+  <details><summary>Preciso instalar algum aplicativo?</summary><p>Não. O cliente usa pelo navegador do celular e você acessa o painel por qualquer computador, tablet ou celular.</p></details>
+  <details><summary>Existe taxa por pedido?</summary><p>Não cobramos comissão. Você paga apenas o plano.</p></details>
+  <details><summary>Como funciona o pagamento?</summary><p>O cliente escolhe Pix, cartão ou dinheiro. No Pix, o QR Code e o copia e cola são gerados com a sua chave e o valor do pedido.</p></details>
+  <details><summary>Posso usar minha marca?</summary><p>Sim: nome, logo, cores, horários e fotos dos produtos.</p></details>
+  <details><summary>Em quanto tempo fica pronto?</summary><p>Você cadastra os itens (ou carrega um cardápio de exemplo) e já tem link e QR Code para divulgar.</p></details>
+</section>
+
+<section class="sec final">
+  <h2>Pronto para <span class="grad-text">vender mais</span>?</h2>
+  <p>Fale com a gente e tenha seu cardápio no ar.</p>
+  <a class="btn primary" id="ctaZap2" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</section>
+
+<footer class="foot">
+  <span>© <span id="ano"></span> ForgeMenu · um produto <b>CSForge</b></span>
+  <span>Desenvolvido por Lucas da Conceição</span>
+</footer>
+
+<script src="config.js"></script>
+<script src="landing.js"></script>
+</body>
+</html>

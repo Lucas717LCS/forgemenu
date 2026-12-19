@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="author" content="Lucas da Conceição">
+<meta name="theme-color" content="#0c0a09">
+<title>Cardápio digital</title>
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="cardapio.css">
+</head>
+<body>
+
+<div id="loading" class="load"><div class="skel" style="height:210px"></div><div class="skel" style="height:44px;margin:18px 0"></div><div class="skel" style="height:120px;margin-bottom:12px"></div><div class="skel" style="height:120px"></div></div>
+<div id="erro" class="erro" hidden></div>
+
+<div id="conteudo" hidden>
+  <header class="mhero" id="hero"></header>
+  <div id="banner" class="banner" hidden></div>
+  <nav class="cats" id="cats" aria-label="Categorias"></nav>
+  <main class="lista" id="lista"></main>
+  <footer class="mfoot" id="rodape"></footer>
+</div>
+
+<button class="track-pill" id="trackPill" hidden></button>
+<button class="cart-bar" id="cartBar" hidden></button>
+<div id="host"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script>
+<script src="qr.js"></script>
+<script src="core.js"></script>
+<script src="cardapio.js"></script>
+</body>
+</html>
